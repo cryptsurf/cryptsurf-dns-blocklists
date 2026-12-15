@@ -1,20 +1,20 @@
 {
   "categories": {
     "ads": {
-      "count": 204505,
-      "sha256": "e2b50c1648e370806f0d3fab69b74db76a0a681664990a68df3b9ea2a49ff925"
+      "count": 205231,
+      "sha256": "e9ab673a2c234c8d761ed7f459c75b2b1780ee4941d01e0b4650e94093ec48e6"
     },
     "adult": {
-      "count": 105228,
-      "sha256": "8e77aafa67129ed7a6c1b37de98163bee6c83d8d8abd90ad6b51ee98612a9390"
+      "count": 102272,
+      "sha256": "8ffb596b11606925e9d9837cd9535f1b2925cf280f006029f51823989dd1a42a"
     },
     "all": {
-      "count": 2944055,
-      "sha256": "6e518a6e883faaa0395a66039e7e78ad8c281f41d9d926e438e084f8ce54948b"
+      "count": 2958315,
+      "sha256": "210eca120a004bdf7366f8b1252de1dec9bb7abb6b404cbe9c6f7e6da6bc25d6"
     },
     "gambling": {
-      "count": 697859,
-      "sha256": "f8d1b291c476047cb57c6f5d5ea4aa0885093760e2c89cefd67044b99fc5813b"
+      "count": 712213,
+      "sha256": "ef9b9a27203b832bc70e9c6009ac4833aa6ef514552ec8d2736479fba8542986"
     },
     "malware": {
       "count": 1916977,
@@ -25,11 +25,11 @@
       "sha256": "6af471fa22d77b435617060a2a5e956dd2fe06558fe178950d2a19c6acc7fb69"
     },
     "trackers": {
-      "count": 237122,
-      "sha256": "407023d0b302ba920a656be2f16e9fdbd4e12bf35204e18bde5a6a1efc471a9d"
+      "count": 238387,
+      "sha256": "4ed26aabdfd4fd5fc611f69cd9be3584c24d2483bba8f377080689a418305dc2"
     }
   },
-  "generated_at": "2026-12-14T11:50:53Z",
+  "generated_at": "2026-12-15T09:15:47Z",
   "profiles": {
     "all-0_ads-0_trackers-0_malware-0_gambling-0_adult-0_social-0": {
       "categories": [],
@@ -47,39 +47,39 @@
       "categories": [
         "adult"
       ],
-      "count": 105228,
-      "sha256": "8e77aafa67129ed7a6c1b37de98163bee6c83d8d8abd90ad6b51ee98612a9390"
+      "count": 102272,
+      "sha256": "8ffb596b11606925e9d9837cd9535f1b2925cf280f006029f51823989dd1a42a"
     },
     "all-0_ads-0_trackers-0_malware-0_gambling-0_adult-1_social-1": {
       "categories": [
         "adult",
         "social"
       ],
-      "count": 113284,
-      "sha256": "4c95053a5c42a68acdd3bd4e7d926ddb26dc547f6db20eb5df433e7f3f36f4b3"
+      "count": 110328,
+      "sha256": "df39312b8614901cee4cb92e1510be87b8c45eb49c268d43d7ddb2fcbd332bfb"
     },
     "all-0_ads-0_trackers-0_malware-0_gambling-1_adult-0_social-0": {
       "categories": [
         "gambling"
       ],
-      "count": 697859,
-      "sha256": "f8d1b291c476047cb57c6f5d5ea4aa0885093760e2c89cefd67044b99fc5813b"
+      "count": 712213,
+      "sha256": "ef9b9a27203b832bc70e9c6009ac4833aa6ef514552ec8d2736479fba8542986"
     },
     "all-0_ads-0_trackers-0_malware-0_gambling-1_adult-0_social-1": {
       "categories": [
         "gambling",
         "social"
       ],
-      "count": 705934,
-      "sha256": "7050cb8e6f7fedbc955d6b67a90684716f30b51656ed2c706c6184c1610f88a0"
+      "count": 720288,
+      "sha256": "5be5a16e650327ccdb32e677fb43bba7bbf4083828517cfda54160dd50814ee9"
     },
     "all-0_ads-0_trackers-0_malware-0_gambling-1_adult-1_social-0": {
       "categories": [
         "gambling",
         "adult"
       ],
-      "count": 803070,
-      "sha256": "a84e037148f9abc8072b598a48e40e6aaf7b11b5c8440addbde7be3b3902cb12"
+      "count": 814468,
+      "sha256": "d849566fd68ecc5f916030953110d6248af850015823acd994779d2970072b57"
     },
     "all-0_ads-0_trackers-0_malware-0_gambling-1_adult-1_social-1": {
       "categories": [
@@ -87,8 +87,8 @@
         "adult",
         "social"
       ],
-      "count": 811126,
-      "sha256": "34cb9ff23766823dcbaac2b98c7d48a6149802b41ab7b58ac92f82dfc5f26078"
+      "count": 822524,
+      "sha256": "934f783046b6979c3d82e41c45e945d7c58467b18bbcb8c8bd9e61980633572a"
     },
     "all-0_ads-0_trackers-0_malware-1_gambling-0_adult-0_social-0": {
       "categories": [
@@ -110,8 +110,8 @@
         "malware",
         "adult"
       ],
-      "count": 2021298,
-      "sha256": "0336fa76f7b1840c5b6a4e63b7d44c26d91f0e683996b3e141b235bf677951df"
+      "count": 2018344,
+      "sha256": "5820722d0b39ff7fed34704ab3fdee9d89952aabaf0ddae263953e9eed47532e"
     },
     "all-0_ads-0_trackers-0_malware-1_gambling-0_adult-1_social-1": {
       "categories": [
@@ -119,16 +119,16 @@
         "adult",
         "social"
       ],
-      "count": 2029350,
-      "sha256": "94f5ab41e535f64cea9c2211522db77b48e2712358bd1be830d2d362014e0125"
+      "count": 2026396,
+      "sha256": "bfc0c9ba4cb2f13761f1966804ad3f005852d7ee34f5cd6acfb63481755a691c"
     },
     "all-0_ads-0_trackers-0_malware-1_gambling-1_adult-0_social-0": {
       "categories": [
         "malware",
         "gambling"
       ],
-      "count": 2544530,
-      "sha256": "f4dc5d6e3c1082c5ab1203269f58aee9befb8b7f48dda337d32ea3e4bbb199cd"
+      "count": 2559323,
+      "sha256": "c436d78fd4c442821a29796ff7e6aee3a0835b20c22095aa8f7b50e36243b742"
     },
     "all-0_ads-0_trackers-0_malware-1_gambling-1_adult-0_social-1": {
       "categories": [
@@ -136,8 +136,8 @@
         "gambling",
         "social"
       ],
-      "count": 2552601,
-      "sha256": "4b41e0c820262c025a830438ac6d63feb37f4490b235e7c95f46af3a7c041769"
+      "count": 2567394,
+      "sha256": "7a41d17fe411f65eb11c7f5ab6c869cafafa9013bdc27b1c0e3d0b733a9bf25b"
     },
     "all-0_ads-0_trackers-0_malware-1_gambling-1_adult-1_social-0": {
       "categories": [
@@ -145,8 +145,8 @@
         "gambling",
         "adult"
       ],
-      "count": 2648835,
-      "sha256": "d324cf4fe9d021b9ba38ed77e1afb57019e9c4e646a531d20e3bbf6ec09a2619"
+      "count": 2660674,
+      "sha256": "a6359865c41522be113d1586d298cc9def378115f0e92c566bc1e13d8cade3b2"
     },
     "all-0_ads-0_trackers-0_malware-1_gambling-1_adult-1_social-1": {
       "categories": [
@@ -155,31 +155,31 @@
         "adult",
         "social"
       ],
-      "count": 2656887,
-      "sha256": "b2295ead602434bf9545e446d38bb867226c8d1252339ddf6a8403815cc6403c"
+      "count": 2668726,
+      "sha256": "17e8774d3d3494072939fc1195ca735152590f72b34f510e674fa69cf7fdcacf"
     },
     "all-0_ads-0_trackers-1_malware-0_gambling-0_adult-0_social-0": {
       "categories": [
         "trackers"
       ],
-      "count": 237122,
-      "sha256": "407023d0b302ba920a656be2f16e9fdbd4e12bf35204e18bde5a6a1efc471a9d"
+      "count": 238387,
+      "sha256": "4ed26aabdfd4fd5fc611f69cd9be3584c24d2483bba8f377080689a418305dc2"
     },
     "all-0_ads-0_trackers-1_malware-0_gambling-0_adult-0_social-1": {
       "categories": [
         "trackers",
         "social"
       ],
-      "count": 245186,
-      "sha256": "e844845e18ff0708f6c5f1acea17fdf7902f9f430cf3b202fb4c0d4f06f712e3"
+      "count": 246451,
+      "sha256": "fb331de7c7c4bb391f36f323e9046973293b9b332f5e3880943a10c141263fb5"
     },
     "all-0_ads-0_trackers-1_malware-0_gambling-0_adult-1_social-0": {
       "categories": [
         "trackers",
         "adult"
       ],
-      "count": 341952,
-      "sha256": "e51da0ca7558b972fac06e398db7bb2dea864f5d16471033f25fe1b14710881b"
+      "count": 340261,
+      "sha256": "0fcb376b2c170c8640929a988f2bad59a0251f437502209c85b4ad308a003e5a"
     },
     "all-0_ads-0_trackers-1_malware-0_gambling-0_adult-1_social-1": {
       "categories": [
@@ -187,16 +187,16 @@
         "adult",
         "social"
       ],
-      "count": 349997,
-      "sha256": "8fd397b4d4f24f22f8ea7a23d2ba530dbb9635b7d3f90701dadc5f9953969b1e"
+      "count": 348306,
+      "sha256": "0cbc941613087ce65c5cc20559b0851eb8535a559390e5360031f86e85b859c8"
     },
     "all-0_ads-0_trackers-1_malware-0_gambling-1_adult-0_social-0": {
       "categories": [
         "trackers",
         "gambling"
       ],
-      "count": 934069,
-      "sha256": "c50ea445c102ca577eedd3a39063958e76f37fd365b93babcaec94759bcc345a"
+      "count": 949674,
+      "sha256": "9fa0dafe9e421985ce971ff3a754a80b1a09539d2e51b7b532e27e573408173f"
     },
     "all-0_ads-0_trackers-1_malware-0_gambling-1_adult-0_social-1": {
       "categories": [
@@ -204,8 +204,8 @@
         "gambling",
         "social"
       ],
-      "count": 942133,
-      "sha256": "b7ceb8bc0b7c6b032f993ffc1ced20d63efa688bd42069a3147c0855d7b404f4"
+      "count": 957738,
+      "sha256": "aa69a97671481c85bad6ac7de58aae906f4c10d5478ce069aac81bb7b2e8ff36"
     },
     "all-0_ads-0_trackers-1_malware-0_gambling-1_adult-1_social-0": {
       "categories": [
@@ -213,8 +213,8 @@
         "gambling",
         "adult"
       ],
-      "count": 1038882,
-      "sha256": "41a15a06200a0ab9c3180277cb7365a986fce449660d6ef695df485b1b770f42"
+      "count": 1051531,
+      "sha256": "31401b6aa42fe899d865a774dc45a0ddef478008d9bda77eef7580d0f2ca8c5b"
     },
     "all-0_ads-0_trackers-1_malware-0_gambling-1_adult-1_social-1": {
       "categories": [
@@ -223,16 +223,16 @@
         "adult",
         "social"
       ],
-      "count": 1046927,
-      "sha256": "dfb6128f8139717234fb0bf597d799d394be0bd9de9735da5d328a2a6f85dfda"
+      "count": 1059576,
+      "sha256": "048671405490f092bad965910fc652edc12bd510c811e2acc4af813a3ff97b57"
     },
     "all-0_ads-0_trackers-1_malware-1_gambling-0_adult-0_social-0": {
       "categories": [
         "trackers",
         "malware"
       ],
-      "count": 2088127,
-      "sha256": "390338cad03b934d1006e46234dad1c42f138de4cf15f4af36ff1d45e1d555f7"
+      "count": 2090394,
+      "sha256": "07cd753cc6bbed02c67185427661af4cdd9d6037b5944671238d5690b29a2763"
     },
     "all-0_ads-0_trackers-1_malware-1_gambling-0_adult-0_social-1": {
       "categories": [
@@ -240,8 +240,8 @@
         "malware",
         "social"
       ],
-      "count": 2096188,
-      "sha256": "7b4a4c589f14784b88326b80bab6465debdebf4cab99753792037239eb4e363c"
+      "count": 2098455,
+      "sha256": "0c1933af7f74a9a2dfa7a45800268bb6ad416267577c87786545bb4bc3c420fb"
     },
     "all-0_ads-0_trackers-1_malware-1_gambling-0_adult-1_social-0": {
       "categories": [
@@ -249,8 +249,8 @@
         "malware",
         "adult"
       ],
-      "count": 2192129,
-      "sha256": "3eb8e3c7fd03f95c07759284328ccdebf20e2fe668bcedd7d34cf71441a30b78"
+      "count": 2191445,
+      "sha256": "b208b6eb4501f871daac425a1bd60fc29f215e49f0d90f4f130dbcfd6b81b1fe"
     },
     "all-0_ads-0_trackers-1_malware-1_gambling-0_adult-1_social-1": {
       "categories": [
@@ -259,8 +259,8 @@
         "adult",
         "social"
       ],
-      "count": 2200171,
-      "sha256": "dd58916c62cc112597574cf2dde4549bed5a6ce70c17ab5e8ac1179472087fde"
+      "count": 2199487,
+      "sha256": "0a5b7de98fcc57d41c57927c7d0cc344aab1608d766b52ceb3d87747f28021f9"
     },
     "all-0_ads-0_trackers-1_malware-1_gambling-1_adult-0_social-0": {
       "categories": [
@@ -268,8 +268,8 @@
         "malware",
         "gambling"
       ],
-      "count": 2715432,
-      "sha256": "01bde32c7a14168888edd7e91e906b3f6691ae42c6ab894e23a20e3c8ed9f2cd"
+      "count": 2732479,
+      "sha256": "c6cbac0e9c598553c7a78a9f85c5a5ef7fe592950c16c05dc951ef1cbc4fc2f0"
     },
     "all-0_ads-0_trackers-1_malware-1_gambling-1_adult-0_social-1": {
       "categories": [
@@ -278,8 +278,8 @@
         "gambling",
         "social"
       ],
-      "count": 2723493,
-      "sha256": "2df571d4bda8b833e4d9ef34c802c006b55f160d84480cab59c96a1379c12198"
+      "count": 2740540,
+      "sha256": "82edc40ea17e3efafc9c66d0109ae6c3a5503c86e3e68e2f0d4e25c08d1d5ae7"
     },
     "all-0_ads-0_trackers-1_malware-1_gambling-1_adult-1_social-0": {
       "categories": [
@@ -288,8 +288,8 @@
         "gambling",
         "adult"
       ],
-      "count": 2819418,
-      "sha256": "5249aa1d46c009ae719fec3dca4c5a724d5ffc84a504768e7af0d2c6350c9c59"
+      "count": 2833514,
+      "sha256": "8b1eaaf3edf8e5f0e67898b1255d1c3f9c196a4d1a9a9a110e1b0496ce0cf50f"
     },
     "all-0_ads-0_trackers-1_malware-1_gambling-1_adult-1_social-1": {
       "categories": [
@@ -299,31 +299,31 @@
         "adult",
         "social"
       ],
-      "count": 2827460,
-      "sha256": "b143d318377f1a0001d8cf6b9d37a7c75a5f5a25615bd0c6df60451dccb0a93a"
+      "count": 2841556,
+      "sha256": "0e55876e3d94528e598c65df44e1e601a201d341bb872d77464359ac5c6cb5f0"
     },
     "all-0_ads-1_trackers-0_malware-0_gambling-0_adult-0_social-0": {
       "categories": [
         "ads"
       ],
-      "count": 204505,
-      "sha256": "e2b50c1648e370806f0d3fab69b74db76a0a681664990a68df3b9ea2a49ff925"
+      "count": 205231,
+      "sha256": "e9ab673a2c234c8d761ed7f459c75b2b1780ee4941d01e0b4650e94093ec48e6"
     },
     "all-0_ads-1_trackers-0_malware-0_gambling-0_adult-0_social-1": {
       "categories": [
         "ads",
         "social"
       ],
-      "count": 212573,
-      "sha256": "fa9ad8f379e719bd0b3268b6379d7890f0ca66e2ca8d9a98ebd3ba1dcff26ad4"
+      "count": 213299,
+      "sha256": "0979dd57135f1849f2ffb3a0bc36520060d9dce8ddc69fdcbfa432cc5d7567d6"
     },
     "all-0_ads-1_trackers-0_malware-0_gambling-0_adult-1_social-0": {
       "categories": [
         "ads",
         "adult"
       ],
-      "count": 309628,
-      "sha256": "d596e87584fbd69f014038ed7cdff0dec2086c2e6b72d7ee9c61e89167fd6828"
+      "count": 307398,
+      "sha256": "bfa0377a38307d58d302e026201c69496b0d746d52bd7979d342fe53757a7682"
     },
     "all-0_ads-1_trackers-0_malware-0_gambling-0_adult-1_social-1": {
       "categories": [
@@ -331,16 +331,16 @@
         "adult",
         "social"
       ],
-      "count": 317677,
-      "sha256": "9573ecff8d485637327db3fee1e3a08ba5723c13fd866262789871f7ad4e55fb"
+      "count": 315447,
+      "sha256": "ac62ce00ecfc1c9e6fa7f6c0132e1473d0dd64d3d34df3bf0074f4d804bcd4ae"
     },
     "all-0_ads-1_trackers-0_malware-0_gambling-1_adult-0_social-0": {
       "categories": [
         "ads",
         "gambling"
       ],
-      "count": 902335,
-      "sha256": "bf4b293c7958387c6818b0680e09ec931d921a3ab6cc1e0fb950b6310dc5d7c7"
+      "count": 917416,
+      "sha256": "82bfdbe909abd92241f729c353aebdc581f91371967d17b11d41b3da1dbcf001"
     },
     "all-0_ads-1_trackers-0_malware-0_gambling-1_adult-0_social-1": {
       "categories": [
@@ -348,8 +348,8 @@
         "gambling",
         "social"
       ],
-      "count": 910403,
-      "sha256": "72d77afd61807704c0fc135e146aba7f79d3ad3523e5f6621fe71e5766c60f2f"
+      "count": 925484,
+      "sha256": "ae1ef61d16ba421441d65731bfd7726a452c5612106b7d8fb83a872643ba912c"
     },
     "all-0_ads-1_trackers-0_malware-0_gambling-1_adult-1_social-0": {
       "categories": [
@@ -357,8 +357,8 @@
         "gambling",
         "adult"
       ],
-      "count": 1007441,
-      "sha256": "9bc34c95b5abd645fbd1402f460a248edb808bc722000b831844f5991c014b04"
+      "count": 1019566,
+      "sha256": "f9a9b90bbeba19c505c783e5266efaf5213feb0deecaa9e9870a4578cee92a1b"
     },
     "all-0_ads-1_trackers-0_malware-0_gambling-1_adult-1_social-1": {
       "categories": [
@@ -367,16 +367,16 @@
         "adult",
         "social"
       ],
-      "count": 1015490,
-      "sha256": "5f2f3db214fd95383d73df3a55ddb25e8b89df82a01c484eac296fa05895ee94"
+      "count": 1027615,
+      "sha256": "62aae7cf7105a4cc46d788296a36d9b84679dc687c8264e4821607aca587099e"
     },
     "all-0_ads-1_trackers-0_malware-1_gambling-0_adult-0_social-0": {
       "categories": [
         "ads",
         "malware"
       ],
-      "count": 2100478,
-      "sha256": "e5843627666fcb67e4913525d75bfd307c226e9e68a62f4fe8b2f1e95173a59e"
+      "count": 2101230,
+      "sha256": "19ef3cf648d4cb9a1cd3aac7e1b1af39149c15d32c705e2ce6735be217b39994"
     },
     "all-0_ads-1_trackers-0_malware-1_gambling-0_adult-0_social-1": {
       "categories": [
@@ -384,8 +384,8 @@
         "malware",
         "social"
       ],
-      "count": 2108542,
-      "sha256": "23731c76c99a4cd0a2158fc51a1ca2a0b77943a532c778171f56ed64fa57ede2"
+      "count": 2109294,
+      "sha256": "3decd80af2e0fbcb078cf40d184632c081db6f0a6c96796b29ba3041934381a4"
     },
     "all-0_ads-1_trackers-0_malware-1_gambling-0_adult-1_social-0": {
       "categories": [
@@ -393,8 +393,8 @@
         "malware",
         "adult"
       ],
-      "count": 2204697,
-      "sha256": "73d0056ef667081f877f834168970c7d5c7552cb022e4eecda3857bd5251958d"
+      "count": 2202495,
+      "sha256": "b02812713eb6a05e6b65f636d492198943e7721672bd5f33cfc34683434e9ec7"
     },
     "all-0_ads-1_trackers-0_malware-1_gambling-0_adult-1_social-1": {
       "categories": [
@@ -403,8 +403,8 @@
         "adult",
         "social"
       ],
-      "count": 2212742,
-      "sha256": "f8e1f3fc8c542e41d362ee384623e886bde8b492b0cd96c4c97d9354c4f766c2"
+      "count": 2210540,
+      "sha256": "585e3e08e29911fd2cbffd9cedd05561f01f38bd2626ee4bb18812f5ae2cb907"
     },
     "all-0_ads-1_trackers-0_malware-1_gambling-1_adult-0_social-0": {
       "categories": [
@@ -412,8 +412,8 @@
         "malware",
         "gambling"
       ],
-      "count": 2728005,
-      "sha256": "19a8a25a7da82cf0e469d24a8c913650b499d35b9a1b0bb1fa1997ec80d2fea0"
+      "count": 2743551,
+      "sha256": "6d4ffc23ac138a2b9ddeb5a7d6a280a4ab8abdc01496a1104ec3afdbc39efc7a"
     },
     "all-0_ads-1_trackers-0_malware-1_gambling-1_adult-0_social-1": {
       "categories": [
@@ -422,8 +422,8 @@
         "gambling",
         "social"
       ],
-      "count": 2736069,
-      "sha256": "26f98cf441016656e9453e65c7d65d8590460949d22812bc850b7c8976189b96"
+      "count": 2751615,
+      "sha256": "e967f78fc86723579fad9d191628bf323d00d8b3f430a2005e5ca52ecafbe2d3"
     },
     "all-0_ads-1_trackers-0_malware-1_gambling-1_adult-1_social-0": {
       "categories": [
@@ -432,8 +432,8 @@
         "gambling",
         "adult"
       ],
-      "count": 2832208,
-      "sha256": "21bc42d8482d4ebb88f89c52ccc78acdd5f291851b5f5b651e8ca921cb9d658d"
+      "count": 2844800,
+      "sha256": "1c7d44a2e257c8d53b0c34560002a9c9832e6e4e6d156c951792fd1fc32c9f3b"
     },
     "all-0_ads-1_trackers-0_malware-1_gambling-1_adult-1_social-1": {
       "categories": [
@@ -443,16 +443,16 @@
         "adult",
         "social"
       ],
-      "count": 2840253,
-      "sha256": "15f993464b8cb496faccee2d40d5907b63917947226b868452cf4d3590b12432"
+      "count": 2852845,
+      "sha256": "082419bc211ce9f604b643794e64795f325fd1856a3afb782ac006c19ec20f50"
     },
     "all-0_ads-1_trackers-1_malware-0_gambling-0_adult-0_social-0": {
       "categories": [
         "ads",
         "trackers"
       ],
-      "count": 357817,
-      "sha256": "3d401ddeaa837d7bf5cd6538ddb0e49f3f8372c645f53397a274c8e1ad01e39a"
+      "count": 359263,
+      "sha256": "07f9e04a02c2c2a7e63e4bc8af02cada3dcb6bc0acbdd8bce17804a9bdd8085a"
     },
     "all-0_ads-1_trackers-1_malware-0_gambling-0_adult-0_social-1": {
       "categories": [
@@ -460,8 +460,8 @@
         "trackers",
         "social"
       ],
-      "count": 365881,
-      "sha256": "80e7f883f10623231f22a26465e1efb38f3b3831fc7508d7924ecd9c99e2a7c9"
+      "count": 367327,
+      "sha256": "5b13e03092714a9a56e07b7db9aca327d202f525368b31d052444baea9ee9196"
     },
     "all-0_ads-1_trackers-1_malware-0_gambling-0_adult-1_social-0": {
       "categories": [
@@ -469,8 +469,8 @@
         "trackers",
         "adult"
       ],
-      "count": 462627,
-      "sha256": "2f38ed685238bb2a15ad65e55529d1356ef6d700bdbe65f54d93b22b690bf389"
+      "count": 461117,
+      "sha256": "6ce58b5e853908ca70389cbe469958ffe5693c035380ace1e388ea3426a3b511"
     },
     "all-0_ads-1_trackers-1_malware-0_gambling-0_adult-1_social-1": {
       "categories": [
@@ -479,8 +479,8 @@
         "adult",
         "social"
       ],
-      "count": 470672,
-      "sha256": "e688f01d49de28f434dfffe4840785baae7c91568be9ad91c2ed1df8716dbe27"
+      "count": 469162,
+      "sha256": "d43b3c62d42a9574fe6e65302e1e31a320e2a4f4cbbded04b2fd2b9663c687a9"
     },
     "all-0_ads-1_trackers-1_malware-0_gambling-1_adult-0_social-0": {
       "categories": [
@@ -488,8 +488,8 @@
         "trackers",
         "gambling"
       ],
-      "count": 1054761,
-      "sha256": "e6eee4306999a7fa7c1537c2d1384dd718b329b75dcbe167ede4f9a88c445402"
+      "count": 1070547,
+      "sha256": "e06450d800bbc8e417d8528c82950bf6abacede57c15f1b3c8b6d003737cdeb5"
     },
     "all-0_ads-1_trackers-1_malware-0_gambling-1_adult-0_social-1": {
       "categories": [
@@ -498,8 +498,8 @@
         "gambling",
         "social"
       ],
-      "count": 1062825,
-      "sha256": "8d89a6e9b32042577042a4ac500e949e2e9838073794f63d2b13680632a0caf9"
+      "count": 1078611,
+      "sha256": "af28b48e6099e776a761fa07537926c42a2400f627c4f7ee7105d067ae2044be"
     },
     "all-0_ads-1_trackers-1_malware-0_gambling-1_adult-1_social-0": {
       "categories": [
@@ -508,8 +508,8 @@
         "gambling",
         "adult"
       ],
-      "count": 1159554,
-      "sha256": "d00cfe867245538c2a2432b3ca63d40f2fb211eadea579ed37b3b649d1901d94"
+      "count": 1172384,
+      "sha256": "be256b79fdff0b9e83347a4ef9bca293b75195555ac8459ec225fa457254faac"
     },
     "all-0_ads-1_trackers-1_malware-0_gambling-1_adult-1_social-1": {
       "categories": [
@@ -519,8 +519,8 @@
         "adult",
         "social"
       ],
-      "count": 1167599,
-      "sha256": "1e38bb753d05f8b1f096d6e9edcb2d40b7dcb4d16cb2d6db977da312b24fc7fb"
+      "count": 1180429,
+      "sha256": "2bd0a68fe149ca9ca1195f46f90e06ff80f3012eb380c4367e5d883fbe98590f"
     },
     "all-0_ads-1_trackers-1_malware-1_gambling-0_adult-0_social-0": {
       "categories": [
@@ -528,8 +528,8 @@
         "trackers",
         "malware"
       ],
-      "count": 2204745,
-      "sha256": "e757fc935ebb92c86ad65e5ec245ba482335a3d632edb341a5d57d3fca65c38d"
+      "count": 2207176,
+      "sha256": "fa418a6f81a151d2deb778efab014cfcdf7bdb149a8953ce55a38dbc792cab07"
     },
     "all-0_ads-1_trackers-1_malware-1_gambling-0_adult-0_social-1": {
       "categories": [
@@ -538,8 +538,8 @@
         "malware",
         "social"
       ],
-      "count": 2212806,
-      "sha256": "e0eb8b2a3c0cfe670118f15458052379a2e73cbaf4091203bb8ec08d12e3bcc6"
+      "count": 2215237,
+      "sha256": "831c8c7409350940c54432fb3f3680a96cd50487cebe82ad804008907c60f77e"
     },
     "all-0_ads-1_trackers-1_malware-1_gambling-0_adult-1_social-0": {
       "categories": [
@@ -548,8 +548,8 @@
         "malware",
         "adult"
       ],
-      "count": 2308727,
-      "sha256": "0a28cf09ae9e2c1e1a599a5007ba3e16c9eb6b136edfc36a1f13c68dd4fc4c70"
+      "count": 2308207,
+      "sha256": "64eae65e8ba4596ee559824a1dd51484ff8f477d84d2864c2cab7a906384b88b"
     },
     "all-0_ads-1_trackers-1_malware-1_gambling-0_adult-1_social-1": {
       "categories": [
@@ -559,8 +559,8 @@
         "adult",
         "social"
       ],
-      "count": 2316769,
-      "sha256": "ed9b6d49b68a2e97024c7f528504141a74f06d0e071bd74d22a66caf6c75814a"
+      "count": 2316249,
+      "sha256": "b7688b6cc6ab042d2a96392dab1da2ebf1f660c6649350d71233b819a66c9aab"
     },
     "all-0_ads-1_trackers-1_malware-1_gambling-1_adult-0_social-0": {
       "categories": [
@@ -569,8 +569,8 @@
         "malware",
         "gambling"
       ],
-      "count": 2832047,
-      "sha256": "41ce3a7aef55e65b16bd625fd989d27b280445294880d85425274594b780eac9"
+      "count": 2849258,
+      "sha256": "9e60e4a98692b109bb1be5ef4fe9537e945a9c6a661964cb8534ea3e1d3b16a1"
     },
     "all-0_ads-1_trackers-1_malware-1_gambling-1_adult-0_social-1": {
       "categories": [
@@ -580,8 +580,8 @@
         "gambling",
         "social"
       ],
-      "count": 2840108,
-      "sha256": "dfc86644ea1a81d6baa663e2a053ca912fc3e93c68fcd708cb2fa584f9df2428"
+      "count": 2857319,
+      "sha256": "4a6ed3401c44f9c56e56da844e8527835323dfacb7d19c0d0411e80f11e3e5bb"
     },
     "all-0_ads-1_trackers-1_malware-1_gambling-1_adult-1_social-0": {
       "categories": [
@@ -591,8 +591,8 @@
         "gambling",
         "adult"
       ],
-      "count": 2936013,
-      "sha256": "419eeaba2b062279fafebaf54f9864cb4e03227a731da64b16b758d53f520624"
+      "count": 2950273,
+      "sha256": "c1f8d741522771c946c82d0c5099b2e6cf0da19ee090e4740ebad56335ee44ed"
     },
     "all-1_ads-1_trackers-1_malware-1_gambling-1_adult-1_social-1": {
       "categories": [
@@ -603,8 +603,8 @@
         "adult",
         "social"
       ],
-      "count": 2944055,
-      "sha256": "6e518a6e883faaa0395a66039e7e78ad8c281f41d9d926e438e084f8ce54948b"
+      "count": 2958315,
+      "sha256": "210eca120a004bdf7366f8b1252de1dec9bb7abb6b404cbe9c6f7e6da6bc25d6"
     }
   },
   "sources": {
